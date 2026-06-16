@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>두번쨔ㅐ 홈페</title>
+</head>
+    <p style="color: blue;">
+        아시는구나
+    </p>
+    <p><h1>스피키네르지마세요</h1>
+        
+        스피키가조아요<br>
+        스피키가조아요<br>
+        스피키가조아요조아ㅣ요<br>
+        
+        <h2>호바기조아요</h2>
+        
+        스피키가조아요<br>
+        스피키가조아요<br>
+        스피키가조아요<br>
+
+        <h3>ㄴ</h3>
+        <h4>와</h4>
+    </p>
+    <p><h1>
+        물의화학식은 H<sub>2</sub>O 입니다. i<sup>2</sup>=-1 
+    </p></h1>
+    <p>
+        <ins>360<sup>o</sup></ins> = <del>한바퀴</del> 뭐ㅑ맞잖아
+    </p>
+    <button style="color: rgb(255, 0, 0);" onclick="alert('와샌즈아시는구나')">
+        Don`t touch this
+    </button>
+    <a href="https://www.youtube.com/watch?v=QDia3e12czc" target="_blank">
+        <img src="./짤보관소/트롤.png">
+    </a>
+    <a href="https://www.youtube.com/watch?v=QDia3e12czc" target="_blank">
+        <img src="./짤보관소/트롤.png" style="position: fixed; right: 100px; top: 100px;">
+    </a>
+    <img src="./짤보관소/오아아악.gif">
+    <!--img src="./짤보관소/람쥐썬더.jpg" style="height: 200px; width: 200px; position: fixed; left: 100px; top: 100px;"-->
+    <img src="./짤보관소/람쥐썬더.jpg" style="height: 150px; width: 150px; position: relative; right: 100px; top: 200px;">
+    <img src="./짤보관소/람쥐썬더.jpg" style="height: 150px; width: 150px;">
+    <img src="./짤보관소/람쥐썬더.jpg" style="height: 150px; width: 150px;">
+    <img src="./짤보관소/람쥐썬더.jpg" style="height: 150px; width: 150px;">
+    <img src="./짤보관소/람쥐썬더.jpg" style="height: 150px; width: 150px;">
+    <img src="./짤보관소/람쥐썬더.jpg" style="height: 150px; width: 150px;">
+    <img src="./짤보관소/람쥐썬더.jpg" style="height: 150px; width: 150px;">
+    <img src="./짤보관소/람쥐썬더.jpg" style="height: 150px; width: 150px;">
+    <img src="./짤보관소/람쥐썬더.jpg" style="height: 150px; width: 150px;">
+    <img src="./짤보관소/람쥐썬더.jpg" style="height: 150px; width: 150px;">
+    <img src="./짤보관소/람쥐썬더.jpg" style="height: 150px; width: 150px;">
+    <img src="./짤보관소/람쥐썬더.jpg" style="height: 150px; width: 150px;">
+    <img src="./짤보관소/람쥐썬더.jpg" style="height: 150px; width: 150px;">
+    <img src="./짤보관소/람쥐썬더.jpg" style="height: 150px; width: 150px;">
+    <img src="./짤보관소/람쥐썬더.jpg" style="height: 1000px; width: 150px;">
+    <img src="./짤보관소/람쥐썬더.jpg" style="height: 150px; width: 5000px;">
+    <img src="./짤보관소/람쥐썬더.jpg" style="height: 1500px; width: 1500px;">
+    <!--와 주석 달기-->
+    <!--이사이트는망해써아니이런-->
+    <button style="color: rgb(255, 0, 0);" onclick="alert('와샌즈아시는구나')">
+        Don`t touch this
+    </button>
+    <img src="./짤보관소/람쥐썬더.jpg" id="테스트" style="height: 150px; width: 150px; position: absolute; left: 100px; top: 1000px;">
+    <button onclick="freeMove()" style="position: absolute; left: 100px; top: 1200px;">
+        <a>오른쪽으로</a>
+    </button>
+    <input type="number" style="position: absolute; left: 200px; top: 1200px;">
+    <img src="./짤보관소/안아줘요.png" id="유령" style="height: 150px; width: 150px; position: absolute; left: 100px; top: 1000px;">
+    <script>
+        window.onload = start
+
+        function start(){
+            ghostMoveMouse()
+            setInterval(follow,100)
+            setTimeout(remove,1000*5)
+        }
+
+        let mousePosX= 300;
+        let mousePosY = 50;
+
+        function follow(){
+            window.addEventListener("mousemove",(mouse) => {
+                mousePosX = mouse.clientX - parseFloat(getGhost().width) / 2
+                mousePosY = mouse.clientY - parseFloat(getGhost().height) / 2
+                ghostMoveMouse()
+            })
+            window.addEventListener("scroll",() => {
+                ghostMoveMouse()
+            })
+        }
+        function ghostMoveMouse(){
+            getGhost().left = mousePosX + "px"
+            getGhost().top = mousePosY + window.pageYOffset + "px"
+        }
+        function getGhost(){
+            return document.getElementById("유령").style
+        }
+        function remove(){
+            document.getElementById("유령").style.visibility = "hidden"
+        }
+
+        a= false;
+        id;
+        function freeMove()
+        {
+            a = !a
+            if(a){
+                id = setInterval(move,10)    
+            }else{
+                clearInterval(id)
+            }
+        }
+
+        function move()
+        {
+            //currPos = document.getElementById("테스트").style.left.slice(0,-2)
+            //currPos = 10 + Number(currPos)
+            //document.getElementById("테스트").style.left = currPos + "px"
+            document.getElementById("테스트").style.left = parseFloat(document.getElementById("테스트").style.left) + 1 + "px"
+        }
+    </script>
+</body>
+</html>

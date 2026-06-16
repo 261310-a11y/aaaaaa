@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>타입</title>
+</head>
+<body>
+    <h1>입력하시오</h1>
+    안녕하신가?<input type="checkbox"> <br>
+    <input type="text">     <br>
+    <input type="hidden">   <br>
+    <input type="number">   <br>
+    <input type="search">   <br>
+    <input type="file">     <br>
+    <input type="image">    <br>
+    <input type="range">    <br>
+
+    <form>
+        <fieldset>
+            <legend>게시글</legend>
+            게시글종류<select>
+                <optgroup label="진지">
+                    <option>긴글</option>
+                    <option>통지</option>
+                    <option>개념글</option>
+                    <option>질문</option>
+                </optgroup>
+                <optgroup label="개드립">
+                    <option>드립</option>
+                    <option>개그</option>
+                    <option>똥글</option>
+                </optgroup>
+                <optgroup label="짤">
+                    <option>짤</option>
+                    <option>움짤</option>
+                    <option>동영상</option>
+                </optgroup>
+                    
+            </select>
+            <p>
+                <label for="제목">제목
+                    <input id="제목" type="text">
+                </label>
+            </p>
+            <p>
+                <label for="글">글
+                    <textarea id="글" type="text">똥글쓰지마시오</textarea> 
+                </label>
+            </p>
+        </fieldset>
+        <button type="submit">
+            <img src="./짤보관소/트롤.png" width="20px" height="20px" alt="null">
+            글 등록
+        </button>
+        <button type="reset" disabled>
+            <img src="./짤보관소/오아아악.gif" width="20px" height="20px" alt="null">
+            글 삭제
+        </button>
+    </form>
+</body>
+</html>
